@@ -27,7 +27,7 @@ A claim `perfil` vira `ROLE_<PERFIL>`; ADMINISTRADOR tem tudo o que SERVIDOR tem
 
 Remover, se existirem: `JWT_SECRET`, `ADMIN_*`.
 
-Build no Render: `./mvnw -DskipTests package` · Start: `java -jar target/demo-0.0.1-SNAPSHOT.jar`.
+Deploy no Render: Web Service com runtime **Docker** (usa o `Dockerfile` da raiz) e Health Check Path `/health`.
 Manter acordado: cron-job.org chamando `GET /health` com `*/5 7-18 * * 1-5`.
 
 ## Endpoints
